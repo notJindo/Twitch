@@ -1,5 +1,15 @@
 # Jindo cards
 
-Card pictures for the Jindo pack opening overlay on Twitch.
+Card pictures and card lists for the Jindo pack opening overlay on Twitch.
+
+- `Season-1` is the first set (123 cards). Each season gets its own folder.
+- `cards` is the old spot for season 1. It can be deleted once both widgets point to `Season-1`.
+
+Inside a season folder:
+
+- `set.json` is the card list: number, rarity, name, moves and text
+- `001.webp` and so on are the paintings
+- `small` holds the finished cards for the binder
+- `parts` holds the card back, pack art and foil textures
 
 Art by Jindo. All rights reserved.
