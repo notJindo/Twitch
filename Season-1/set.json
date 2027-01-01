@@ -1,4 +1,4 @@
-{"cards":[
+{"code":"JND01","cards":[
 {"id":"n001","no":"001","r":0,"el":"fire","art":"a_camp","name":"Kamja Watcher","hp":60,"kind":"Campfire Jindo.  Will not blink until it is done","moves":[["e","Warm Paws",10,"Heal 10 from one friend."],["ea","Too Hot to Hold",30,"Flip a coin. If tails, he drops it."]],"weak":"water","resist":"leaf","run":1,"note":"He says it needs one more minute. He has said that for an hour."},
 {"id":"n002","no":"002","r":0,"el":"fire","name":"Heater Hog","hp":80,"kind":"Space Heater Jindo.  Has not moved since October","moves":[["e","Puddle Mode",10,"He is now a liquid. Skip your turn."],["ea","Hog the Heat",40,"Nobody else gets to be warm."]],"weak":"water","resist":"leaf","run":2,"note":"The heater is set to low. He is not."},
 {"id":"n003","no":"003","r":0,"el":"fire","name":"Burnt Toast","hp":60,"kind":"Breakfast Jindo.  Banned from the toaster","moves":[["e","Smoke Alarm",20,"Everyone covers their ears."],["ea","Extra Crispy",30,"Add 10 for each burnt slice."]],"weak":"water","resist":"leaf","run":1,"note":"He made it for you. Say thank you."},

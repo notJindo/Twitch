@@ -7,7 +7,7 @@ Card pictures and card lists for the Jindo pack opening overlay on Twitch.
 
 Inside a season folder:
 
-- `set.json` is the card list: number, rarity, name, moves and text
+- `set.json` is the card list: the set code printed on every card (`JND01`), then number, rarity, name, moves and text
 - `001.webp` and so on are the paintings
 - `small` holds the finished cards for the binder
 - `parts` holds the card back, pack art and foil textures
