@@ -10,6 +10,6 @@ Inside a season folder:
 - `set.json` is the card list: the set code printed on every card (`JND01`), then number, rarity, name, moves and text
 - `001.webp` and so on are the paintings
 - `small` holds the finished cards for the binder
-- `parts` holds the card back, pack art and foil textures
+- `parts` holds the card back, pack art and foil textures. `parts/pack.webp` is the picture on the season's pack
 
 Art by Jindo. All rights reserved.
